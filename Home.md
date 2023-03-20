@@ -1,4 +1,8 @@
-## MeetUp Redux Store Shape:
+## Meetup Features:
+- Create, read update, delete for Groups.
+- Create, read, delete for Events.
+
+## Meetup Redux Store Shape:
 
 ```js
 store = {
